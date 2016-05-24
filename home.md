@@ -8,7 +8,7 @@
 
 <h2>Scripts Description:
 
-[General description](/hardware components/)
+[General description](/general description/)
 
 [Bee12bits](/bee12bits/)
 
