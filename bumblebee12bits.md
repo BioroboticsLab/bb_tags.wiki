@@ -1,4 +1,3 @@
-
 First snippet
 ```
 #!python
@@ -58,3 +57,7 @@ s.addElement(t)
 s.save('./testOutput/Bee12bitsEven.svg', encoding='UTF-8')
 print('done! ' + str(numT) + ' Tags')
 ```
+
+The resulting tag follows the same design as the bee tag but with slightly different dimensions.
+
+![TagDimensionsBumbleBee](/uploads/01ff8fca47d278ac8816283358c076ff/TagDimensionsBumbleBee.png)
