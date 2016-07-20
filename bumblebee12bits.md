@@ -60,4 +60,4 @@ print('done! ' + str(numT) + ' Tags')
 
 The resulting tag follows the same design as the bee tag but with slightly different dimensions.
 
-![TagDimensionsBumbleBee](/uploads/01ff8fca47d278ac8816283358c076ff/TagDimensionsBumbleBee.png)
+![TagDimensionsBumbleBee](https://git.imp.fu-berlin.de/bioroboticslab/bb_tags/uploads/01ff8fca47d278ac8816283358c076ff/TagDimensionsBumbleBee.png)
