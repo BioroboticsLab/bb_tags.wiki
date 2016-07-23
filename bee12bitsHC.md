@@ -1,1 +1,1 @@
-![](https://git.imp.fu-berlin.de/bioroboticslab/bb_tags/uploads/77a67ceb5abb019fe6da7a910f326020/TagBeeCharBits.png)
+![](https://git.imp.fu-berlin.de/bioroboticslab/bb_tags/uploads/144d637f18e24b5798eeb83584c3c0aa/TagBeeCharHamming.png)
