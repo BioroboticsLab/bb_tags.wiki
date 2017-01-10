@@ -3,17 +3,17 @@
 
 <h2>General Information:
 
-[About](/about/)
+[About](/BioroboticsLab/bb_tags/wiki/about/)
 
 
 <h2>Scripts Description:
 
-[General description](/general-description/)
+[General description](/BioroboticsLab/bb_tags/wiki/general-description/)
 
-[Bee12bits](/bee12bits/)
+[Bee12bits](/BioroboticsLab/bb_tags/wiki/bee12bits/)
 
-[Bee12bitsHC](/bee12bitsHC/)
+[Bee12bitsHC](/BioroboticsLab/bb_tags/wiki/bee12bitsHC/)
 
-[Bee16bits](/bee16bits/)
+[Bee16bits](/BioroboticsLab/bb_tags/wiki/bee16bits/)
 
-[BumbleBee12bits](/bumblebee12bits/)
+[BumbleBee12bits](/BioroboticsLab/bb_tags/wiki/bumblebee12bits/)
